@@ -1,0 +1,6 @@
+{
+  "name": "AUTARCH",
+  "description": "Real-time existential machine intelligence that analyzes what life is about and questions humanity's existence.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
